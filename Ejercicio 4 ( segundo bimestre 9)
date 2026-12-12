@@ -1,0 +1,23 @@
+Inicio
+  notas[5]
+  suma = 0
+  contador = 0
+
+  // Cargar y sumar
+  Para i = 0 hasta 4 hacer
+    Leer notas[i]
+    suma = suma + notas[i]
+  FinPara
+
+  promedio = suma / 5
+
+  // Contar las que superan el promedio
+  Para i = 0 hasta 4 hacer
+    Si notas[i] > promedio Entonces
+      contador = contador + 1
+    FinSi
+  FinPara
+
+  Escribir "Promedio: ", promedio
+  Escribir "Encima del promedio: ", contador
+Fin
