@@ -1,0 +1,23 @@
+Inicio
+  notas[5]
+  Para i = 0 hasta 4 hacer
+    Leer notas[i]
+  FinPara
+
+  // Supongo que la primera es la mayor y la menor
+  mayor = notas[0]
+  menor = notas[0]
+
+  // Comparar con las demás
+  Para i = 1 hasta 4 hacer
+    Si notas[i] > mayor Entonces
+      mayor = notas[i]
+    FinSi
+    Si notas[i] < menor Entonces
+      menor = notas[i]
+    FinSi
+  FinPara
+
+  Escribir "Mayor: ", mayor
+  Escribir "Menor: ", menor
+Fin
