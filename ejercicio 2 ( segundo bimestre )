@@ -1,0 +1,16 @@
+Inicio
+  // Arreglo con precios, ejemplo 5 productos
+  precios[5] = [1.50, 2.00, 0.75, 3.20, 1.10]
+  total = 0
+
+  // Sumar todos los precios
+  Para i = 0 hasta 4 hacer
+    total = total + precios[i]
+  FinPara
+
+  // Calcular promedio
+  promedio = total / 5
+
+  Escribir "Total: ", total
+  Escribir "Promedio: ", promedio
+Fin
