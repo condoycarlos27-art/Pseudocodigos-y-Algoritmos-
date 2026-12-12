@@ -1,0 +1,19 @@
+Inicio
+  // Arreglo para guardar 6 notas
+  notas[6]
+  
+  // Cargar las notas
+  Para i = 0 hasta 5 hacer
+    Escribir "Nota del estudiante ", i+1
+    Leer notas[i]
+  FinPara
+
+  // Revisar una por una
+  Para i = 0 hasta 5 hacer
+    Si notas[i] >= 7 Entonces
+      Escribir "Estudiante ", i+1, " APROBÓ con ", notas[i]
+    Sino
+      Escribir "Estudiante ", i+1, " NO APROBÓ con ", notas[i]
+    FinSi
+  FinPara
+Fin
