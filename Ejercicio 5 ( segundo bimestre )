@@ -1,0 +1,9 @@
+Inicio
+  // Arreglo con 5 nombres
+  nombres[5] = ["Ana", "Luis", "María", "Carlos", "Sofía"]
+
+  // Mostrar uno por uno
+  Para i = 0 hasta 4 hacer
+    Escribir "Estudiante ", i+1, ": ", nombres[i]
+  FinPara
+Fin
