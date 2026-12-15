@@ -1,0 +1,43 @@
+Inicio
+  // Definir
+  Definir notas[12], suma, promedio, mayor, menor Como Real
+  Definir aprobados, reprobados, posMayor, posMenor, i Como Entero
+
+  // 1. Cargar 12 notas validando 0-10
+  Para i <- 0 Hasta 11 Hacer
+    Repetir
+      Escribir "Nota ", i+1, ": "
+      Leer notas[i]
+    Hasta Que notas[i] >= 0 Y notas[i] <= 10
+  FinPara
+
+  // 2. Promedio
+  suma <- 0
+  Para i <- 0 Hasta 11 Hacer
+    suma <- suma + notas[i]
+  FinPara
+  promedio <- suma / 12
+
+  // 3. Aprobados / Reprobados
+  aprobados <- 0 ; reprobados <- 0
+  Para i <- 0 Hasta 11 Hacer
+    Si notas[i] >= 7 Entonces aprobados <- aprobados + 1
+    SiNo reprobados <- reprobados + 1
+    FinSi
+  FinPara
+
+  // 4. Mayor y menor con posición
+  mayor <- notas[0] ; menor <- notas[0]
+  posMayor <- 0 ; posMenor <- 0
+  Para i <- 1 Hasta 11 Hacer
+    Si notas[i] > mayor Entonces mayor <- notas[i]; posMayor <- i; FinSi
+    Si notas[i] < menor Entonces menor <- notas[i]; posMenor <- i; FinSi
+  FinPara
+
+  // 5. Mensaje según promedio
+  Si promedio >= 9 Entonces Escribir "Excelente"
+  SiNo Si promedio >= 7 Entonces Escribir "Bueno"
+  SiNo Si promedio >= 5 Entonces Escribir "Regular"
+  SiNo Escribir "Deficiente"
+  FinSi
+Fin
