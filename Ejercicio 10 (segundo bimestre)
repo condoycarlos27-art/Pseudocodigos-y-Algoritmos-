@@ -1,0 +1,28 @@
+Inicio
+  Definir notas[15], suma, promInicial, promFinal Como Real
+  Definir i, cantRecup, aprobadosFinal Como Entero
+  // Cargar notas 0-10
+  Para i <- 0 Hasta 14 Hacer
+    Repetir Leer notas[i] Hasta Que notas[i]>=0 Y notas[i]<=10
+  FinPara
+  // Promedio inicial
+  suma <- 0; Para i<-0 Hasta 14 Hacer suma<-suma+notas[i] FinPara
+  promInicial <- suma / 15
+  // Recuperación
+  cantRecup <- 0
+  Para i <- 0 Hasta 14 Hacer
+    Si notas[i] < 7 Entonces
+      cantRecup <- cantRecup + 1
+      Escribir "Nueva nota para estudiante ", i+1, ": "
+      Leer nueva
+      Si nueva > notas[i] Entonces notas[i] <- nueva FinSi
+    FinSi
+  FinPara
+  // Promedio final
+  suma <- 0; aprobadosFinal <- 0
+  Para i <- 0 Hasta 14 Hacer
+    suma <- suma + notas[i]
+    Si notas[i] >= 7 Entonces aprobadosFinal <- aprobadosFinal + 1 FinSi
+  FinPara
+  promFinal <- suma / 15
+Fin
