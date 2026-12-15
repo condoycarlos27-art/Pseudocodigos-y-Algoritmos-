@@ -1,0 +1,15 @@
+Inicio
+  Definir temp[9], moviles[7], suma, promGeneral, mayorMovil Como Real
+  Definir i Como Entero
+  Para i <- 0 Hasta 8 Hacer Leer temp[i] FinPara
+  suma <- 0
+  Para i <- 0 Hasta 8 Hacer suma <- suma + temp[i] FinPara
+  promGeneral <- suma / 9
+  mayorMovil <- -999; contSup <- 0
+  Para i <- 0 Hasta 6 Hacer
+    moviles[i] <- (temp[i] + temp[i+1] + temp[i+2]) / 3
+    Escribir "Prom móvil ", i+1, ": ", moviles[i]
+    Si moviles[i] > mayorMovil Entonces mayorMovil <- moviles[i] FinSi
+    Si moviles[i] > promGeneral Entonces contSup <- contSup + 1 FinSi
+  FinPara
+Fin
