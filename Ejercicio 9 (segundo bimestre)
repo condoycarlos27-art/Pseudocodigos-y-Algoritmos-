@@ -1,0 +1,19 @@
+Inicio
+  Definir temp[10], suma, promedio Como Real
+  Definir i, cont25, posMayor, posMenor Como Entero
+  Para i <- 0 Hasta 9 Hacer Leer temp[i] FinPara
+  suma <- 0; cont25 <- 0
+  Para i <- 0 Hasta 9 Hacer
+    suma <- suma + temp[i]
+    Si temp[i] > 25 Entonces cont25 <- cont25 + 1 FinSi
+  FinPara
+  promedio <- suma / 10
+  mayor <- temp[0]; menor <- temp[0]; posMayor <- 0; posMenor <- 0
+  Para i <- 1 Hasta 9 Hacer
+    Si temp[i] > mayor Entonces mayor <- temp[i]; posMayor <- i FinSi
+    Si temp[i] < menor Entonces menor <- temp[i]; posMenor <- i FinSi
+  FinPara
+  Si promedio > 25 Entonces Escribir "Caluroso"
+  SiNo Si promedio >= 20 Entonces Escribir "Templado"
+  SiNo Escribir "Fresco" FinSi
+Fin
