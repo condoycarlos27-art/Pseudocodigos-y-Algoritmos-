@@ -1,0 +1,18 @@
+Inicio
+  Definir nums[12], buscar, cont, i Como Entero
+  Definir porc Como Real
+  Para i <- 0 Hasta 11 Hacer Leer nums[i] FinPara
+  Escribir "Número a buscar: "; Leer buscar
+  cont <- 0
+  Para i <- 0 Hasta 11 Hacer
+    Si nums[i] == buscar Entonces
+      cont <- cont + 1
+      Escribir "Encontrado en pos ", i
+    FinSi
+  FinPara
+  Si cont == 0 Entonces Escribir "No existe en el arreglo"
+  SiNo
+    porc <- cont * 100 / 12
+    Escribir "Aparece ", cont, " veces, ", porc, "%"
+  FinSi
+Fin
