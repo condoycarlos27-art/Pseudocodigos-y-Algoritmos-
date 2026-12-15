@@ -1,0 +1,22 @@
+Inicio
+  Definir nums[10], i, j, contador, cantPrimos, sumaPrimos Como Entero
+  Definir esPrimo Como Logico
+  Para i <- 0 Hasta 9 Hacer Leer nums[i] FinPara
+  cantPrimos <- 0; sumaPrimos <- 0
+  Para i <- 0 Hasta 9 Hacer
+    // Verificar si nums[i] es primo
+    Si nums[i] > 1 Entonces
+      contador <- 0
+      Para j <- 1 Hasta nums[i] Hacer
+        Si nums[i] MOD j == 0 Entonces contador <- contador+1 FinSi
+      FinPara
+      Si contador == 2 Entonces
+        cantPrimos <- cantPrimos+1
+        sumaPrimos <- sumaPrimos + nums[i]
+        Escribir nums[i], " es primo en pos ", i
+      FinSi
+    FinSi
+  FinPara
+  Si cantPrimos > 5 Entonces Escribir "Mayoría son primos"
+  SiNo Escribir "Mayoría NO son primos" FinSi
+Fin
