@@ -1,0 +1,18 @@
+Inicio
+  Definir precios[7], finales[7] Como Real
+  Definir i, contDesc Como Entero
+  Definir totalOrig, totalFinal, ahorro Como Real
+  Para i <- 0 Hasta 6 Hacer Leer precios[i] FinPara
+  totalOrig <- 0; totalFinal <- 0; contDesc <- 0
+  Para i <- 0 Hasta 6 Hacer
+    totalOrig <- totalOrig + precios[i]
+    Si precios[i] > 15 Entonces
+      finales[i] <- precios[i] * 0.90
+      contDesc <- contDesc + 1
+    SiNo
+      finales[i] <- precios[i]
+    FinSi
+    totalFinal <- totalFinal + finales[i]
+  FinPara
+  ahorro <- totalOrig - totalFinal
+Fin
