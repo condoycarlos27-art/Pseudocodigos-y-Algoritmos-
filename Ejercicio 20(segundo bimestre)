@@ -1,0 +1,22 @@
+Inicio
+  Definir notas[10], suma, promedio, porcAprob Como Real
+  Definir i, aprob, reprob Como Entero
+  Para i <- 0 Hasta 9 Hacer
+    Repetir Leer notas[i] Hasta Que notas[i]>=0 Y notas[i]<=10
+  FinPara
+  suma <- 0; aprob <- 0
+  mayor <- notas[0]; menor <- notas[0]
+  Para i <- 0 Hasta 9 Hacer
+    suma <- suma + notas[i]
+    Si notas[i] >= 7 Entonces aprob <- aprob+1 FinSi
+    Si notas[i] > mayor Entonces mayor <- notas[i] FinSi
+    Si notas[i] < menor Entonces menor <- notas[i] FinSi
+  FinPara
+  promedio <- suma / 10
+  reprob <- 10 - aprob
+  rango <- mayor - menor
+  porcAprob <- aprob * 100 / 10
+  Si porcAprob > 80 Entonces Escribir "Rendimiento Alto"
+  SiNo Si porcAprob >= 50 Entonces Escribir "Rendimiento Medio"
+  SiNo Escribir "Rendimiento Bajo" FinSi
+Fin
