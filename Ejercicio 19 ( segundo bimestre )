@@ -1,0 +1,24 @@
+Inicio
+  Definir notas[10], suma, promedio Como Real
+  Definir i, invalidas, correcciones Como Entero
+  Para i <- 0 Hasta 9 Hacer Leer notas[i] FinPara
+  // Contar inválidas
+  invalidas <- 0
+  Para i <- 0 Hasta 9 Hacer
+    Si notas[i] < 0 O notas[i] > 10 Entonces invalidas <- invalidas + 1 FinSi
+  FinPara
+  // Corregir solo inválidas
+  correcciones <- 0
+  Para i <- 0 Hasta 9 Hacer
+    Mientras notas[i] < 0 O notas[i] > 10 Hacer
+      Escribir "Nota ", i+1, " inválida (", notas[i], "). Ingrese correcta 0-10:"
+      Leer notas[i]
+      correcciones <- correcciones + 1
+    FinMientras
+  FinPara
+  suma <- 0
+  Para i <- 0 Hasta 9 Hacer suma <- suma + notas[i] FinPara
+  promedio <- suma / 10
+  Escribir "Inválidas iniciales: ", invalidas
+  Escribir "Correcciones realizadas: ", correcciones
+Fin
