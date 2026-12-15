@@ -1,0 +1,16 @@
+Inicio
+  Definir notas[8], temp Como Real
+  Definir i, j Como Entero
+  Para i <- 0 Hasta 7 Hacer Leer notas[i] FinPara
+  // Burbuja
+  Para i <- 0 Hasta 6 Hacer
+    Para j <- 0 Hasta 6 - i Hacer
+      Si notas[j] > notas[j+1] Entonces
+        temp <- notas[j]; notas[j] <- notas[j+1]; notas[j+1] <- temp
+      FinSi
+    FinPara
+  FinPara
+  // Mediana: 8 es par -> promedio de posiciones 3 y 4 (0-index)
+  mediana <- (notas[3] + notas[4]) / 2
+  diferencia <- notas[7] - notas[0]
+Fin
