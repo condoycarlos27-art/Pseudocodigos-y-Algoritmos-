@@ -1,0 +1,13 @@
+Inicio
+  Definir ventas[6], total, promedio, porc Como Real
+  Definir i, cont100, posMayor, posMenor Como Entero
+  Para i <- 0 Hasta 5 Hacer Leer ventas[i] FinPara
+  total <- 0; cont100 <- 0
+  Para i <- 0 Hasta 5 Hacer
+    total <- total + ventas[i]
+    Si ventas[i] > 100 Entonces cont100 <- cont100 + 1 FinSi
+  FinPara
+  promedio <- total / 6
+  porc <- cont100 * 100 / 6
+  // Mayor y menor igual que ejercicios anteriores
+Fin
