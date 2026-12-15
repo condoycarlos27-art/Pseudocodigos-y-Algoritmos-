@@ -1,0 +1,16 @@
+Inicio
+  Definir asist[10], suma, promedio Como Real
+  Definir i, perfecta, faltanMas2 Como Entero
+  Para i <- 0 Hasta 9 Hacer
+    Repetir Leer asist[i] Hasta Que asist[i]>=0 Y asist[i]<=5
+  FinPara
+  suma <- 0; perfecta <- 0; faltanMas2 <- 0
+  Para i <- 0 Hasta 9 Hacer
+    suma <- suma + asist[i]
+    Si asist[i] == 5 Entonces perfecta <- perfecta+1 FinSi
+    Si asist[i] < 3 Entonces faltanMas2 <- faltanMas2+1 FinSi // faltó más de 2 días = asistió menos de 3
+  FinPara
+  promedio <- suma / 10
+  // Mayor y menor asistencia igual que antes
+  Si (promedio / 5 * 100) < 70 Entonces Escribir "Alerta: asistencia baja, menor al 70%" FinSi
+Fin
