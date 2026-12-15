@@ -1,0 +1,27 @@
+Inicio
+  Definir edades[20], suma, promedio Como Real
+  Definir i, menores18, entre18_25, mayores25 Como Entero
+  Definir moda, maxRep, cont Como Entero
+  // Cargar 15-40
+  Para i <- 0 Hasta 19 Hacer
+    Repetir Leer edades[i] Hasta Que edades[i]>=15 Y edades[i]<=40
+  FinPara
+  // Promedio y rangos
+  suma <- 0; menores18 <- 0; entre18_25 <- 0; mayores25 <- 0
+  Para i <- 0 Hasta 19 Hacer
+    suma <- suma + edades[i]
+    Si edades[i] < 18 Entonces menores18 <- menores18+1
+    SiNo Si edades[i] <= 25 Entonces entre18_25 <- entre18_25+1
+    SiNo mayores25 <- mayores25+1 FinSi
+  FinPara
+  promedio <- suma / 20
+  // Moda: contar repeticiones de cada edad
+  moda <- edades[0]; maxRep <- 0
+  Para i <- 0 Hasta 19 Hacer
+    cont <- 0
+    Para j <- 0 Hasta 19 Hacer
+      Si edades[j] == edades[i] Entonces cont <- cont+1 FinSi
+    FinPara
+    Si cont > maxRep Entonces maxRep <- cont; moda <- edades[i] FinSi
+  FinPara
+Fin
