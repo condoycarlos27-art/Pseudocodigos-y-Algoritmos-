@@ -1,0 +1,24 @@
+Inicio
+  Definir gastos[7], total, promedio Como Real
+  Definir i, posMayor, posMenor, sobrePromedio Como Entero
+  // Cargar validando >=0
+  Para i <- 0 Hasta 6 Hacer
+    Repetir Leer gastos[i] Hasta Que gastos[i] >= 0
+  FinPara
+  // Total y promedio
+  total <- 0
+  Para i <- 0 Hasta 6 Hacer total <- total + gastos[i] FinPara
+  promedio <- total / 7
+  // Mayor y menor
+  mayor <- gastos[0]; menor <- gastos[0]; posMayor <- 0; posMenor <- 0
+  Para i <- 1 Hasta 6 Hacer
+    Si gastos[i] > mayor Entonces mayor <- gastos[i]; posMayor <- i FinSi
+    Si gastos[i] < menor Entonces menor <- gastos[i]; posMenor <- i FinSi
+  FinPara
+  // Contar días sobre promedio
+  sobrePromedio <- 0
+  Para i <- 0 Hasta 6 Hacer
+    Si gastos[i] > promedio Entonces sobrePromedio <- sobrePromedio + 1 FinSi
+  FinPara
+  Si total > 20 Entonces Escribir "Recomendación: Usa bus o comparte viaje para ahorrar" FinSi
+Fin
