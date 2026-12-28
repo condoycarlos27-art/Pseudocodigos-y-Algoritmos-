@@ -1,0 +1,6 @@
+Algoritmo DiagonalPrincipal
+  Leer n // orden de matriz cuadrada
+  Leer matriz A de n x n
+  Para i = 1 Hasta n
+    Escribir A[i][i] // fila igual a columna
+FinAlgoritmo
