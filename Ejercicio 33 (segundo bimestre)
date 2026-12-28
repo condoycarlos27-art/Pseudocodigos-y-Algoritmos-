@@ -1,0 +1,9 @@
+Algoritmo PorEscalar
+  Leer m, n
+  Leer matriz A
+  Leer k // escalar
+  Para i = 1 Hasta m
+    Para j = 1 Hasta n
+      B[i][j] <- A[i][j] * k
+  Escribir B
+FinAlgoritmo
