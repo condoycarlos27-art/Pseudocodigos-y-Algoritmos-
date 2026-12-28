@@ -1,0 +1,9 @@
+Algoritmo SumaColumnas
+  Leer m, n
+  Leer matriz A
+  Para j = 1 Hasta n
+    suma <- 0 // reiniciar en cada columna
+    Para i = 1 Hasta m
+      suma <- suma + A[i][j] // cambia la fila, columna fija
+    Escribir "Columna ", j, ": ", suma
+FinAlgoritmo
