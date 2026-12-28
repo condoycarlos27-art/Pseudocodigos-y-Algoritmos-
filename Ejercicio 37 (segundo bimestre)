@@ -1,0 +1,10 @@
+Algoritmo IntercambiarColumnas
+  Leer m, n
+  Leer matriz A
+  Leer c1, c2 // columnas a intercambiar
+  Para i = 1 Hasta m
+    aux <- A[i][c1]
+    A[i][c1] <- A[i][c2]
+    A[i][c2] <- aux
+  Escribir A
+FinAlgoritmo
