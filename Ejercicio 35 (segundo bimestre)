@@ -1,0 +1,16 @@
+Algoritmo MultiplicarDosMatrices
+  Leer m, n // dimensiones de A
+  Leer p, q // dimensiones de B
+  Si n <> p Entonces
+    Escribir "No se pueden multiplicar" // validar compatibilidad
+  Sino
+    Leer matriz A
+    Leer matriz B
+    Para i = 1 Hasta m
+      Para j = 1 Hasta q
+        suma <- 0
+        Para k = 1 Hasta n
+          suma <- suma + A[i][k] * B[k][j]
+        C[i][j] <- suma
+    Escribir C
+FinAlgoritmo
