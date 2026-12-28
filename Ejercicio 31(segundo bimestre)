@@ -1,0 +1,10 @@
+Algoritmo Promedio
+  Leer m, n
+  Leer matriz A
+  suma <- 0
+  Para i = 1 Hasta m
+    Para j = 1 Hasta n
+      suma <- suma + A[i][j]
+  promedio <- suma / (m * n) // dividir entre total de elementos
+  Escribir promedio // con dos decimales
+FinAlgoritmo
