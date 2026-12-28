@@ -1,0 +1,10 @@
+Algoritmo IntercambiarFilas
+  Leer m, n
+  Leer matriz A
+  Leer f1, f2 // filas a intercambiar
+  Para j = 1 Hasta n
+    aux <- A[f1][j]
+    A[f1][j] <- A[f2][j]
+    A[f2][j] <- aux
+  Escribir A
+FinAlgoritmo
