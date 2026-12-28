@@ -1,0 +1,7 @@
+Algoritmo SumaFilas
+  Leer matriz A de m x n
+  Para i=1 Hasta m
+    suma <- 0 // reiniciar por cada fila
+    Para j=1 Hasta n: suma <- suma + A[i][j]
+    Escribir "Fila ", i, ": ", suma
+FinAlgoritmo
