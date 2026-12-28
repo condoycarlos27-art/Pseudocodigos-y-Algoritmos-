@@ -1,0 +1,10 @@
+Algoritmo MatrizIdentidad
+  Leer n // orden
+  Para i = 1 Hasta n
+    Para j = 1 Hasta n
+      Si i = j Entonces
+        A[i][j] <- 1 // diagonal principal
+      Sino
+        A[i][j] <- 0
+  Escribir A
+FinAlgoritmo
