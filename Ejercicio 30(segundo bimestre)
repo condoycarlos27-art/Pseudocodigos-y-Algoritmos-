@@ -1,0 +1,11 @@
+Algoritmo ContarMayores
+  Leer m, n
+  Leer matriz A
+  Leer valor // valor de referencia
+  contador <- 0
+  Para i = 1 Hasta m
+    Para j = 1 Hasta n
+      Si A[i][j] > valor Entonces
+        contador <- contador + 1
+  Escribir "Mayores: ", contador
+FinAlgoritmo
