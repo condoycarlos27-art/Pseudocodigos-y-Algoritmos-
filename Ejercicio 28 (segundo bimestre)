@@ -1,0 +1,14 @@
+Algoritmo Maximo
+  Leer m, n
+  Leer matriz A
+  mayor <- A[1][1] // suponer que el primero es el mayor
+  fila <- 1
+  columna <- 1
+  Para i = 1 Hasta m
+    Para j = 1 Hasta n
+      Si A[i][j] > mayor Entonces
+        mayor <- A[i][j]
+        fila <- i
+        columna <- j
+  Escribir mayor, fila, columna
+FinAlgoritmo
