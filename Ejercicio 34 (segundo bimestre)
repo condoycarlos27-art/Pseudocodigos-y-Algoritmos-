@@ -1,0 +1,9 @@
+Algoritmo SumaDosMatrices
+  Leer m, n // mismas dimensiones para las dos
+  Leer matriz A
+  Leer matriz B
+  Para i = 1 Hasta m
+    Para j = 1 Hasta n
+      C[i][j] <- A[i][j] + B[i][j] // elemento a elemento
+  Escribir C
+FinAlgoritmo
