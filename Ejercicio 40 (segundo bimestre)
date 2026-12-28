@@ -1,0 +1,9 @@
+Algoritmo Rotar90
+  Leer n
+  Leer matriz A de n x n
+  Para i = 1 Hasta n
+    Para j = 1 Hasta n
+      R[j][n+1-i] <- A[i][j] // nueva posicion al rotar
+  Escribir "Original", A
+  Escribir "Rotada", R
+FinAlgoritmo
