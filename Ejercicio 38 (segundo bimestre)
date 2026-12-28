@@ -1,0 +1,14 @@
+Algoritmo ParesImpares
+  Leer m, n
+  Leer matriz A de enteros
+  pares <- 0
+  impares <- 0
+  Para i = 1 Hasta m
+    Para j = 1 Hasta n
+      Si A[i][j] MOD 2 = 0 Entonces
+        pares <- pares + 1
+      Sino
+        impares <- impares + 1
+  Escribir "Pares: ", pares
+  Escribir "Impares: ", impares
+FinAlgoritmo
